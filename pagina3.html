@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Menciones Honoríficas</title>
+    <style>
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            margin: 0;
+            padding: 40px 20px;
+            background-color: #D1D4EB;
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        header {
+            background: #1A3296;
+            color: white;
+            padding: 30px;
+            border-radius: 12px;
+            margin-bottom: 30px;
+            width: 95%;
+            max-width: 1100px;
+            text-align: center;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+        }
+
+        .contenido-amplio {
+            background: #fff;
+            padding: 40px;
+            border-radius: 12px;
+            width: 95%;
+            max-width: 1100px;
+            box-shadow: 0 4px 20px rgba(0,0,0,0.08);
+            line-height: 1.6;
+        }
+
+        h2 {
+            color: #1A3296;
+            font-size: 2rem;
+            margin-top: 0;
+            border-bottom: 2px solid #D1D4EB;
+            padding-bottom: 15px;
+            text-align: center;
+        }
+
+        /* Contenedor para cada mención */
+        .mencion-item {
+            display: flex;
+            align-items: center;
+            gap: 30px; /* Espacio entre imagen y texto */
+            margin-bottom: 40px;
+            padding-bottom: 20px;
+            border-bottom: 1px dashed #D1D4EB;
+        }
+
+        /* Invertir el orden de la segunda mención para que no se vea monótono */
+        .mencion-item.reverse {
+            flex-direction: row-reverse;
+        }
+
+        .mencion-item img {
+            border-radius: 12px;
+            object-fit: cover;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.2);
+            flex-shrink: 0; /* Evita que la imagen se aplaste */
+        }
+
+        .mencion-texto {
+            flex: 1;
+        }
+
+        .mencion-texto p {
+            font-size: 1.1rem;
+            color: #333;
+            margin: 0;
+        }
+
+        .boton-volver {
+            margin-top: 30px;
+            text-decoration: none;
+            color: #1A3296;
+            font-weight: bold;
+            font-size: 1rem;
+            transition: color 0.3s;
+        }
+
+        .boton-volver:hover {
+            color: #4a62c1;
+        }
+
+        /* Ajuste para pantallas pequeñas (celulares) */
+        @media (max-width: 768px) {
+            .mencion-item, .mencion-item.reverse {
+                flex-direction: column;
+                text-align: center;
+            }
+            .mencion-item img {
+                width: 100%;
+                max-width: 300px;
+                height: auto;
+            }
+        }
+    </style>
+</head>
+<body>
+
+    <header>
+        <h1>Menciones Honoríficas</h1>
+    </header>
+
+    <main class="contenido-amplio">
+        <h2>Todo un año de datos para estos lugares</h2>
+
+        <section class="mencion-item">
+            <img src="../capa/IMG-20260507-WA0021 (1).jpg" width="280" height="211" alt="Jefe de grupo">
+            <div class="mencion-texto">
+                <p><strong>Reconocimiento para una de las personas que más se rifó en el grupo:</strong><br>
+                Fuiste un buen jefe de grupo lo que duró el semestre, me alegra que hayas sido tú. Aunque siempre te lleven a junta y te la pases más tiempo allá, ayudaste con varias cosas de la organización.</p>
+            </div>
+        </section>
+
+        <section class="mencion-item reverse">
+            <img src="../capa/IMG-20260507-WA0022.jpg" width="280" height="211" alt="Arturo">
+            <div class="mencion-texto">
+                <p>Muchas gracias <strong>Arturo</strong> por todo el apoyo, y también por estar presente en los momentos clave. Y claro, ¡no olvidemos la vez que le pasaste el trabajo a Julio y causaste que nos cancelaran un sello! Momentos inolvidables.</p>
+            </div>
+        </section>
+
+        <section class="mencion-item">
+            <img src="../capa/IMG-20260507-WA0038.jpg" width="211" height="280" alt="Profesor">
+            <div class="mencion-texto">
+                <p>Y por último, muchas gracias al <strong>Profe</strong> que aguantó todas nuestras copiaderas e interrupciones en medio de las explicaciones. No podríamos haber llegado hasta aquí sin usted. Muchas gracias por toda la paciencia que nos ha tenido. <3</p>
+            </div>
+        </section>
+
+    </main>
+
+    <a href="index.html" class="boton-volver">← Volver al inicio</a>
+
+</body>
+</html>
